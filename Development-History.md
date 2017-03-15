@@ -76,3 +76,19 @@ This update did quite a bit, so we'll go through a list of its changes:
 * Compressor is turned off
 
 ## Week 5
+
+### High Boiler
+The first code is started on a possible shooter for fuel into the high boiler
+#### February 2nd
+First version of a [high shooter subsystem](https://github.com/cyborgs3335/STEAMworks/commit/922a75191894ff38adb891472196db162a947b19)
+
+### Vision
+#### February 3rd
+New [vision pipeline with a blur](https://github.com/cyborgs3335/STEAMworks/commit/ca47c9f862de951a9ff1f7ac6548413d0c9043b5)
+
+#### February 4th
+[A method added](https://github.com/cyborgs3335/STEAMworks/commit/bac26673f29862370e93a7356a8548d9d96d5d3a) to return target detection
+
+### Ultrasonics
+#### February 4th
+Added an [ultrasonic subsystem](https://github.com/cyborgs3335/STEAMworks/commit/ee07d6e59322c39595a2e552a2ce5313aeab5e5e)
